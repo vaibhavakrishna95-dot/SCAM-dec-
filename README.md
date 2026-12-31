@@ -6,7 +6,7 @@
 ![Python Version](https://img.shields.io/badge/Python-3.13%2B-blue)
 ![Framework](https://img.shields.io/badge/Framework-Flask%203.1-black)
 ![ML Engine](https://img.shields.io/badge/ML-scikit--learn-orange)
-![Accuracy](https://img.shields.io/badge/Model%20Accuracy-98.74%25-brightgreen)t
+![Accuracy](https://img.shields.io/badge/Model%20Accuracy-98.74%25-brightgreen)
 ![Dataset](https://img.shields.io/badge/Dataset-UCI%20SMS%20Spam-purple)
 
 ---
